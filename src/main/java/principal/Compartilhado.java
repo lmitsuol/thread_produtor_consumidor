@@ -1,9 +1,3 @@
-
-/**
- * Classe que contém o buffer a ser compartilhado entre o produto e o consumidor.
- *
- * @author osmar
- */
 public class Compartilhado {
 
     private int buffer;
