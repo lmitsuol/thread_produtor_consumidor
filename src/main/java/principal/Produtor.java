@@ -1,8 +1,3 @@
-/**
- * Classe produtora.
- * 
- * @author osmar
- */
 public class Produtor implements Runnable {
 
     private Compartilhado x;
