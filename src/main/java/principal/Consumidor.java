@@ -1,8 +1,3 @@
-/**
- * Classe consumidora.
- * 
- * @author osmar
- */
 public class Consumidor implements Runnable {
 
     private Compartilhado x;
